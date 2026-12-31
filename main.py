@@ -7,3 +7,6 @@ def somma(a,b):
 
 def sottrazione(a,b):
     return a-b
+
+def moltiplicazione(a,b):
+    return a+b
