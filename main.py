@@ -18,7 +18,7 @@ def quadrato(a):
     return a**2
 
 def cubo(a):
-    return a**3
+    return a**4
 
 
 #fine part sulle funzioni
