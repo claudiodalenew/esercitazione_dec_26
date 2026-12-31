@@ -10,3 +10,9 @@ def sottrazione(a,b):
 
 def moltiplicazione(a,b):
     return a*b
+
+def quadrato(a):
+    return a**2
+
+def cubo(a):
+    return a**3
