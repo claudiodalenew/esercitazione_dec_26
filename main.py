@@ -16,3 +16,6 @@ def quadrato(a):
 
 def cubo(a):
     return a**3
+
+
+#fine part sulle funzioni
